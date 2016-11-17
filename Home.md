@@ -35,6 +35,8 @@ The best thing you can do to start growing the network is run a node and the eas
 
 Here are some detailed instructions on how to run a hosted node: https://github.com/interledgerjs/ilp-kit/blob/master/RUN.md
 
+You can find a list of known nodes to seed your peering list with here: https://github.com/interledgerjs/ilp-kit/wiki/Known-ILP-Nodes
+
 ##### Make some money
 
 If you believe in ILP and want to see the network grow then run a node, but if you're just interested in being an early adopter, growing your network of peers and possibly making some money then this is also an opportunity to do that. 
