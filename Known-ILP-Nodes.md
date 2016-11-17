@@ -6,7 +6,7 @@ This is a list of known nodes as submitted by the people running them.
 | https://nexus.justmoon.com | us.usd.nexus. | stefan | 
 | https://cornelius.sharafian.com | usd.us.cornelius. | sharafian | 
 | https://cygnus.vahehovhannisyan.com | | | 
-| https://gordon.mearnag.org | | | 
+| https://gordon.mearnag.org | us.usd.mearnag.gordon.| connie | 
 | https://grifiti.web-payments.net | | | 
 | https://coins.paleorbglow.com | | | 
 | https://pineapplesheep.ilp.rocks | lu.eur.pineapplesheep. | pineapplesheep | 
