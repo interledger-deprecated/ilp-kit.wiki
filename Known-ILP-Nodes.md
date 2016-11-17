@@ -10,4 +10,3 @@ This is a list of known nodes as submitted by the people running them.
 | https://grifiti.web-payments.net | us.usd.grifiti. | pkrey | 
 | https://coins.paleorbglow.com | | | 
 | https://pineapplesheep.ilp.rocks | lu.eur.pineapplesheep. | pineapplesheep | 
-| https://coins.paleorbglow.com | | | 
