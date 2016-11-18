@@ -33,7 +33,7 @@ So you're keen to be a part of this revolution in global payments, what can you 
 
 The best thing you can do to start growing the network is run a node and the easiest way to do this is to use the purpose built ilp-kit. Obviously, if you're up to it you could build your own node using other componenets from the reference implementation or even build your own.
 
-Here are some detailed instructions on how to run a hosted node: https://github.com/interledgerjs/ilp-kit/blob/master/RUN.md
+Here are some detailed instructions on how to run a hosted node: https://github.com/interledgerjs/ilp-kit/blob/master/docs/SETUP.md
 
 You can find a list of known nodes to seed your peering list with here: https://github.com/interledgerjs/ilp-kit/wiki/Known-ILP-Nodes
 
