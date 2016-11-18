@@ -1,5 +1,3 @@
-# Development
-
 > NOTE: This is an apache server config for developers. If you want to setup a production environment check out [this guide](https://github.com/interledgerjs/ilp-kit/blob/master/SETUP.md).
 
 ## Port forwarding
