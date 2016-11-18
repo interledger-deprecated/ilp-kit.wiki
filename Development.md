@@ -1,6 +1,8 @@
+# Development
+
 > NOTE: This is an apache server config for developers. If you want to setup a production environment check out [this guide](https://github.com/interledgerjs/ilp-kit/blob/master/SETUP.md).
 
-# Port forwarding
+## Port forwarding
 
 In most cases it makes sense to expose the wallet through 443 (or 80) port, in which case you need to setup a port forwarding that will forward `API_PORT` requests to `API_PUBLIC_PORT` (443 or 80). Note that the port forwarding should work for both http(s) and websocket connections.
 
@@ -27,7 +29,7 @@ Here's an example of an Apache 2.4 virtual host with enabled port forwarding.
 </VirtualHost> 
 ```
 
-# Apache Virtual Hosts
+## Apache Virtual Hosts
 
 > Note: The wallet instances are running on port 80, but we also need to setup virtual hosts on port 443 for the webfinger lookups (issue mentioned above).
 
