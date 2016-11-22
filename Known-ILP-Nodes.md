@@ -9,4 +9,5 @@ This is a list of known nodes as submitted by the people running them.
 | https://gordon.mearnag.org | us.usd.mearnag.gordon.| connie | 
 | https://grifiti.web-payments.net | us.usd.grifiti. | pkrey | 
 | https://coins.paleorbglow.com | | | 
-| https://pineapplesheep.ilp.rocks | lu.eur.pineapplesheep. | pineapplesheep | 
+| https://pineapplesheep.ilp.rocks | lu.eur.pineapplesheep. | pineapplesheep |
+| https://milton.ilp.network | gb.gbp.milton. | javi | 
