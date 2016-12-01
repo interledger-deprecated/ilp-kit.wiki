@@ -13,3 +13,4 @@ This is a list of known nodes as submitted by the people running them.
 | https://milton.ilp.network | gb.gbp.milton. | javi |
 | https://interledger.kr | kr.krw.interledgerkorea. | mspark |
 | https://ilp.bigchaindb.com | de.eur.bigchaindb. | dimitri |
+| https://ilp-kes.abdishakur.com | ke.kes.kes-ilp. | abdishakur |
