@@ -15,5 +15,6 @@ This is a list of known nodes as submitted by the people running them.
 | https://coins.paleorbglow.com | us.usd.paleorbglow. | kanaan | 
 | https://cornelius.sharafian.com | us.usd.cornelius. | sharafian | 
 | https://cygnus.vahehovhannisyan.com | us.usd.cygnus | vahe |
-| https://grifiti.web-payments.net | us.usd.grifiti. | pkrey | 
+| https://grifiti.web-payments.net | us.usd.grifiti. | pkrey |
+| https://hive.dennisappelt.com | lu.eur.hive. | dennis |
 
