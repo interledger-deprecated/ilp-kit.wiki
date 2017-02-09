@@ -18,5 +18,5 @@ This is a list of known nodes as submitted by the people running them.
 | https://grifiti.web-payments.net | us.usd.grifiti. | pkrey |
 | https://hive.dennisappelt.com | lu.eur.hive. | dennis |
 | https://payment.am | am.amd.payment. | mesrop |
-| https://ilp-kit.michielbdejong.com | ? | ? |
+| https://ilp-kit.michielbdejong.com | lu.eur.michiel. | michiel |
 | https://john.jpvbs.com | ? | ? |
