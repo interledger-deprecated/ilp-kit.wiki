@@ -19,4 +19,4 @@ This is a list of known nodes as submitted by the people running them.
 | https://hive.dennisappelt.com | lu.eur.hive. | dennis |
 | https://payment.am | am.amd.payment. | mesrop |
 | https://ilp-kit.michielbdejong.com | ? | ? |
-| john.jpvbs.com | ? | ? |
+| https://john.jpvbs.com | ? | ? |
