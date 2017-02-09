@@ -1,5 +1,13 @@
 Ideas for improving Interledger and ILP-Kit
 
+# Bitcoin (Lightning) or Ethereum Integration
+
+Enable Interledger (micro)payments over one of the major cryptocurrencies. This mainly entails figuring out how to support the Interledger [Ledger Plugin](https://github.com/interledger/rfcs/blob/master/0004-ledger-plugin-interface/0004-ledger-plugin-interface.md) functionality using the new ledger.
+
+# Build Micropayments Into an App or Protocol
+
+Imagine the Web without ads, Torrents where seeders compete to upload files to you as fast as possible, or the Internet without DDoS attacks. Interledger micropayments can be used to enable each of these visions. 
+
 # Social Media Integration
 
 When users run an ILP-Kit node the first thing they need to do is find other people they trust that are also running nodes so they can peer with them.
