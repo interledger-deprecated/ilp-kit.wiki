@@ -8,6 +8,10 @@ Enable Interledger (micro)payments over one of the major cryptocurrencies. This 
 
 Imagine the Web without ads, Torrents where seeders compete to upload files to you as fast as possible, or the Internet without DDoS attacks. Interledger micropayments can be used to enable each of these visions. 
 
+# Implement an ILP Client in a New Programming Language
+
+The main ILP client is in Javascript now and we've got a Java one in the works. Are you a Go, Python, C, or Elixir guru? Let's enable sending and receiving ILP payments in as many programming languages as possible!
+
 # Social Media Integration
 
 When users run an ILP-Kit node the first thing they need to do is find other people they trust that are also running nodes so they can peer with them.
