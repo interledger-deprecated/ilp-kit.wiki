@@ -20,3 +20,4 @@ This is a list of known nodes as submitted by the people running them.
 | https://payment.am | am.amd.payment. | mesrop |
 | https://ilp-kit.michielbdejong.com | lu.eur.michiel. | michiel |
 | https://john.jpvbs.com | ? | ? |
+| https://royalcrypto.com | ca.btc.royalcrypto. | twarden |
