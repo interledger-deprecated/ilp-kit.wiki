@@ -20,7 +20,7 @@ Since we are asking nodes to trust one another it is likely that nodes will peer
 
 We can seed this process by facilitating in-person social interactions of enthusiasts and encouraging them to peer with one another so we encourage the community to run local meetups to gather other enthusiasts and start building a local Interledger subnet. If this goes well, local communities will emerge around this movement in the same way that LocalBitcoins evolved to connect geographically co-located Bitcoin traders.
 
-With well established geographically centred subnets it only takes a few nodes providing connectivity across these subnets for this to evolve into a global network of networks, the Interldger.
+With well established geographically centred subnets it only takes a few nodes providing connectivity across these subnets for this to evolve into a global network of networks, the Interledger.
 
 It is likely that if we can demonstrate the value of this initiative to the crypto-currency community then that will be fertile ground to seed the network. Many crypto-currency networks such as Lightning and Raden have similar goals to ILP but are limited by the fact that they can only operate on the back of blockchain-based ledgers. If we can establish a number of connectors that provide access to these networks the knock-on effect and reach could be game-changing.
 
@@ -31,7 +31,7 @@ So you're keen to be a part of this revolution in global payments, what can you 
 #### 1. Run a node 
 
 
-The best thing you can do to start growing the network is run a node and the easiest way to do this is to use the purpose built ilp-kit. Obviously, if you're up to it you could build your own node using other componenets from the reference implementation or even build your own.
+The best thing you can do to start growing the network is run a node and the easiest way to do this is to use the purpose built ilp-kit. Obviously, if you're up to it you could build your own node using other components from the reference implementation or even build your own.
 
 Here are some detailed instructions on how to run a hosted node: https://github.com/interledgerjs/ilp-kit/blob/master/docs/SETUP.md
 
@@ -41,7 +41,7 @@ You can find a list of known nodes to seed your peering list with here: https://
 
 If you believe in ILP and want to see the network grow then run a node, but if you're just interested in being an early adopter, growing your network of peers and possibly making some money then this is also an opportunity to do that. 
 
-Connectors can charge a fee for their services and while we want to bootsrap the network as a low cost network for low value payments we believe that the Interledger will eventually underpin most payments just as the Internet underpins most communications today.
+Connectors can charge a fee for their services and while we want to bootstrap the network as a low cost network for low value payments we believe that the Interledger will eventually underpin most payments just as the Internet underpins most communications today.
 
 Building a good network of peers and establishing a reputation as a reliable and high performing connector is a great way to get in early potentially be a major node in the Internet of Value.
 
@@ -57,11 +57,11 @@ We're moving real money but the goal is to test the capabilities of ILP not over
 
 Nobody is going to come to your aid if you are not careful and peer with other nodes without doing your due diligence and then losing large sums of money so be responsible and let's only use small value payments.
 
-We're building a neutral, decentralized payment network that is currenty outside the remit of traditional regualators and banks because it is entirely peer to peer. As the community we should be responsible about how we use it so that it continues to grow.
+We're building a neutral, decentralized payment network that is currently outside the remit of traditional regulators and banks because it is entirely peer to peer. As the community we should be responsible about how we use it so that it continues to grow.
 
 #### 2. Peer with other nodes
 
-To do something useful with your node you'll need to peer with other nodes. This goves your peers access to each other through you and ultimately to any other node.
+To do something useful with your node you'll need to peer with other nodes. This gives your peers access to each other through you and ultimately to any other node.
 
 Peering in most p2p networks like Bitcoin is easy because the node software has ways to automatically find peers, ILP is different and each time you create a peering relationship you need to trust that peer (or find an ILP-enabled ledger to use as your common pool of liquidity).
 
@@ -83,7 +83,7 @@ Just like every other network that has grown from nothing before, significant gr
 
 Micropayments and low value person to person payments are an ideal way to bootstrap the network. The low values of each payment mean it's easier to manage exposure and risk as we mature the network.
 
-Establishing the Interledger and using it is a typical chicken and egg problem. Building ILP into applications is easy with the existing componenets but until there is a working Interledger it is purely academic. Likewise, it's difficult to justify standing up nodes on the network if there are no applications using the network.
+Establishing the Interledger and using it is a typical chicken and egg problem. Building ILP into applications is easy with the existing components but until there is a working Interledger it is purely academic. Likewise, it's difficult to justify standing up nodes on the network if there are no applications using the network.
 
 ### Micropayments
 
