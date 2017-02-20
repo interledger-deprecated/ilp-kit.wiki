@@ -1,4 +1,4 @@
-This is a list of known nodes as submitted by the people running them.
+This is a list of known nodes as submitted by the people running them. See also [Connector.Land](https://connector.land) (under construction)
 
 | ILP Kit URL | Ledger Prefix | Owner's Connector Account | 
 |-------------|---------------|-------------------|
